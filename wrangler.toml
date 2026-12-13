@@ -1,0 +1,9 @@
+name = "workers-image-hosting"
+main = "./src/index.js"
+compatibility_date = "2022-11-08"
+
+kv_namespaces = [
+  { binding = "LINK", id = "55c58b5ed34a49cea32e95a5cf188d06",preview_id='d7d86f2a1a2a4094a7f26945d6871e29'}
+]
+[site]
+bucket = "./static/dist"
